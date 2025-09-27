@@ -1,0 +1,5 @@
+<!-- res/drawable/spinner_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#C8CCCE"/> <!-- Couleur de fond claire, tu peux la changer -->
+    <corners android:radius="16dp"/> <!-- Coins arrondis -->
+</shape>

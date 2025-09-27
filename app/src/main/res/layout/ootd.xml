@@ -1,0 +1,65 @@
+<LinearLayout android:padding="16dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    xmlns:android="http://schemas.android.com/apk/res/android"> <!-- Changer 'wrap_content' en 'match_parent' -->
+
+    <CalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/tvDateStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Statut de la date"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="12dp">
+
+        <Button
+            android:id="@+id/buttonViewClothingList"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add a clothing Item from your closet"
+            android:textColor="@color/white"
+            android:backgroundTint="#030E24"
+            android:layout_marginEnd="8dp" /> <!-- Petit espacement entre les boutons -->
+
+        <Button
+            android:id="@+id/buttonSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sauvegarder"
+            android:textColor="@color/white"
+            android:backgroundTint="#030E24" />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vêtements enregistrés :"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#030E24"/>
+
+    <!-- Liste des vêtements enregistrés -->
+    <ListView
+        android:id="@+id/listViewClothingItems"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

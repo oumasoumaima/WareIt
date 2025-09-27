@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+
+    <!-- Inverted wave path at the top -->
+    <path
+        android:fillColor="#F1FFFFFF"
+        android:pathData="M0,60 Q90,20 180,60 T360,60 L360,240 L0,240 Z"/>
+</vector>

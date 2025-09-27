@@ -1,0 +1,70 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/welcomeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to Your Wardrobe"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#030E24"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="120dp"/>
+
+    <!-- Subtitle Text -->
+    <TextView
+        android:id="@+id/welcomeSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Organize, Style, and Express Yourself"
+        android:textSize="16sp"
+        android:textColor="#7A7A7A"
+        android:textStyle="italic"
+        app:layout_constraintTop_toBottomOf="@id/welcomeTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Swipable Button with Arrow -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/goToWardrobeButton"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Start Organizing"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        app:cornerRadius="16dp"
+        app:backgroundTint="#030E24"
+        app:layout_constraintTop_toBottomOf="@id/welcomeSubtitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"
+        app:endIconMode="custom"
+        app:endIconDrawable="@drawable/ic_arrow_forward"
+        android:paddingEnd="16dp"
+        android:drawableEnd="@drawable/ic_arrow_forward"
+        android:drawablePadding="8dp"
+        android:gravity="center" />
+
+    <!-- Swipe Indicator -->
+    <ImageView
+        android:id="@+id/swipeIndicator"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_swipe_right"
+        android:contentDescription="Swipe to the right"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/goToWardrobeButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">WearIt</string>
+    <string name="filter_button_desc">Filter options</string>
+    <string name="clothing_grid_desc">List of clothing items</string>
+    <string name="back_button_desc">boutton back</string>
+    <string name="closet_icon_desc">closet icon</string>
+
+    <string-array name="season_array">
+        <item>Été</item>
+        <item>Hiver</item>
+        <item>Printemps</item>
+        <item>Automne</item>
+    </string-array>
+    <string-array name="occasion_array">
+        <item>Casual</item>
+        <item>Formal</item>
+        <item>Party</item>
+        <item>Outdoor</item>
+    </string-array>
+
+    <string-array name="category_array">
+    <item>Top</item>
+    <item>Pants</item>
+    <item>Jackets</item>
+    <item>Accessories</item>
+    </string-array>
+
+    <string name="faq_search_hint">Search questions...</string>
+
+    <!-- Liste des filtres pour trier -->
+    <string-array name="filter_options">
+        <item>Recently added</item>
+        <item>Name A-Z</item>
+        <item>Oldest first</item>
+    </string-array>
+
+    <!-- Liste des catégories -->
+    <string-array name="category_options">
+        <item>All</item>
+        <item>Tops</item>
+        <item>Pants</item>
+        <item>Shoes</item>
+        <item>Jewelry</item>
+    </string-array>
+
+</resources>

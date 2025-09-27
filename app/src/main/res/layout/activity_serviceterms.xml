@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:elevation="4dp"
+        android:padding="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginHorizontal="8dp"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        android:layout_gravity="center">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/termsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Terms of Service"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1F2937"
+            android:layout_marginBottom="24dp"
+            android:letterSpacing="0.02"
+            android:fontFamily="sans-serif-medium" />
+
+        <!-- 1. Introduction -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Introduction"
+            android:textSize="18sp"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="By accessing or using this application, you agree to be bound by these Terms of Service."
+            android:textSize="15sp"
+            android:textColor="#4B5563"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- 2. User Responsibilities -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. User Responsibilities"
+            android:textSize="18sp"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Users must not use the service for any unlawful or harmful activities, including but not limited to distributing malicious software, harassing others, or violating intellectual property rights."
+            android:textSize="15sp"
+            android:textColor="#4B5563"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- 3. Privacy Policy -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Privacy Policy"
+            android:textSize="18sp"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We value your privacy. Please refer to our Privacy Policy to understand how we collect, use, and protect your personal information."
+            android:textSize="15sp"
+            android:textColor="#4B5563"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- 4. Modification of Terms -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Modification of Terms"
+            android:textSize="18sp"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We reserve the right to modify these terms at any time. Continued use of the application after changes constitutes your acceptance of the new terms."
+            android:textSize="15sp"
+            android:textColor="#4B5563"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- 5. Termination -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Termination"
+            android:textSize="18sp"
+            android:textColor="#111827"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We may suspend or terminate your access to the application if you violate these Terms of Service or engage in conduct that we deem harmful to other users or to the application."
+            android:textSize="15sp"
+            android:textColor="#4B5563"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Accept Terms Button -->
+        <Button
+            android:id="@+id/acceptTermsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accept Terms"
+            android:textAllCaps="false"
+            android:backgroundTint="#030E24"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="12dp"
+            android:paddingVertical="12dp"
+            android:fontFamily="sans-serif-medium"
+            android:elevation="2dp"
+            android:onClick="showConfirmationDialog" />
+
+    </LinearLayout>
+</ScrollView>

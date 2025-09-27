@@ -1,0 +1,10 @@
+<!-- res/drawable/dotted_border.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <stroke
+        android:width="2dp"
+        android:color="#5CE0E0E0"
+        android:dashWidth="6dp"
+        android:dashGap="4dp" />
+    <solid android:color="@android:color/transparent" />
+    <corners android:radius="16dp" />
+</shape>

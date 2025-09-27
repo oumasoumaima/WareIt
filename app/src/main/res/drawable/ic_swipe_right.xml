@@ -1,0 +1,10 @@
+<!-- res/drawable/ic_swipe_right.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#080D2A"
+        android:pathData="M12,4l-1.41,1.41L22.17,15H4v2h18.17l-11.58,9.59L12,24l14-14-14-14z"/>
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape xmlns:android="http://schemas.android.com/apk/res/android">
+        <solid android:color="#FFFFFF"/>  <!-- Fond blanc -->
+        <corners android:radius="20dp"/>  <!-- Coins arrondis -->
+        <stroke android:color="#CCCCCC" android:width="1dp"/>  <!-- Bordure grise -->
+    </shape>
+
+</selector>
